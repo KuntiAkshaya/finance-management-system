@@ -1,0 +1,21 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+input,
+select {
+  border-radius: 10px !important;
+}

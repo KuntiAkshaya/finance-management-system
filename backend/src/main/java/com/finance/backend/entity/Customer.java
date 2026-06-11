@@ -1,0 +1,15 @@
+package com.finance.backend.entity;
+import jakarta.persistence.*;
+import lombok.Data;
+@Entity
+@Data
+@Table(name = "customers")
+public class Customer {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    private String name;
+    private String phone;
+    private String aadhaarNumber;
+    private String address;
+}
